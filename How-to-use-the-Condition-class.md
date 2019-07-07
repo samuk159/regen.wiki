@@ -5,6 +5,9 @@ The Condition class has two basic properties: field and value. Field is the name
     @Entity
     public class Product {
         private String name;
+        private Date entryDate;
+
+        // Getters and setters
     }
 ```
 Now let's suppose you want to search for the product with the name "Ice cream". This is how you would do it with regen:
