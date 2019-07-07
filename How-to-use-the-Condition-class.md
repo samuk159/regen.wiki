@@ -33,7 +33,7 @@ Now let's say you want to search for 'Ice cream' but you also want the product w
 ```json
     {
         "field": "name",
-        "conditionalOperator": "LIKE"
+        "conditionalOperator": "LIKE",
         "value": "Ice cream"
     }
 ```
@@ -65,7 +65,7 @@ The LIKE, LIKE_START, and LIKE_END operators need to receive strings. If you use
 ```json
     {
         "field": "name",
-        "conditionalOperator": "LIKE_START"
+        "conditionalOperator": "LIKE_START",
         "value": "Strawberry"
     }
 ```
@@ -73,7 +73,7 @@ Or
 ```json
     {
         "field": "name",
-        "conditionalOperator": "LIKE_END"
+        "conditionalOperator": "LIKE_END",
         "value": "cream"
     }
 ```
