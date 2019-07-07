@@ -1,3 +1,6 @@
 Welcome to the regen wiki!
-* ### How to use the Condition class: 
+1. ### How to use the Condition class: 
 https://github.com/samuk159/regen/wiki/How-to-use-the-Condition-class
+2. ### Combining conditions:
+https://github.com/samuk159/regen/wiki/Combining-conditions
+
