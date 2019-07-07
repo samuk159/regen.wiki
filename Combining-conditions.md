@@ -76,3 +76,5 @@ You can also pass the logicalOperator in the constructor of the Condition. Like 
     Condition rootCondition = new Condition(LogicalOperator.OR);
 ```
 This tells regen to group the root condition's sub conditions by the OR operator.
+Previous:
+https://github.com/samuk159/regen/wiki/How-to-use-the-Condition-class
