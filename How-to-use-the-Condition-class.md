@@ -126,3 +126,5 @@ Or as JSON:
         "value": "Ice cream, soda"
     }
 ```
+Next:
+https://github.com/samuk159/regen/wiki/Combining-conditions
