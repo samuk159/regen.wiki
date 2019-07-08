@@ -157,7 +157,7 @@ Or programmatically:
 You can use as many levels of sub conditions as your database supports.
 
 ## Access control
-You liked the option to receive the Condition as JSON from client-side but are afraid that they try to search for something they are not allowed? One way of solving this i  create a parent condition and add the condition received from the client-side to that condition. This way your parent condition will always be executed. Let's suppose your product and your users both have a warehouseId and you don't want a user to see the products from other warehouses but still want the client-side to be able to search for wathever he wants. You could do it like this:
+You liked the option to receive the Condition as JSON from client-side but are afraid that they try to search for something they are not allowed? One way of solving this is creating a parent condition and add the condition received from the client-side to that condition. This way your parent condition will always be executed. Let's suppose your product and your users both have a warehouseId and you don't want a user to see the products from other warehouses but still want the client-side to be able to search for wathever he wants. You could do it like this:
 ```java
     Condition parentCondition = new Condition(LogicalOperator.AND); 
     // You could also just call the constructor with no arguments since AND is the default logical operator
