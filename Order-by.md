@@ -56,3 +56,6 @@ We decided to use an object in the OrderBy class instead of just a string as the
 
 Previous:
 https://github.com/samuk159/regen/wiki/Group-by
+
+Next:
+https://github.com/samuk159/regen/wiki/Projections
