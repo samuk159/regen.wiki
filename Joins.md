@@ -28,12 +28,12 @@ the equivalent condition model as JSON would be something like this:
         "fieldJoins": [
             {
                 "sourceField": null,
-                "field": "subCategory"
+                "field": "subCategory",
                 "type": "INNER"
             },
             {
                 "sourceField": "subCategory",
-                "field": "category"
+                "field": "category",
                 "type": "LEFT"
             }
         ]
