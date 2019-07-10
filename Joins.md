@@ -15,7 +15,7 @@ By default, regen joins the entities using inner join. If you need to use a diff
     }
 ```
 ## Different joins in the same condition's field
-Let's suppose your product has a subCategory field, it's subCategory field has a category field and you want to use an left join on the join between subCategory and category but want to use a inner join between product and category. To do this with regen's condition you need to use the condition's fieldJoins property. It is an array of objects, and each object has the following properties: sourceField, field and type. Type is the type of the join (LEFT, INNER or RIGHT), sourceField is the source of the join statement and field is the target. If the source of the join is the entity you are searching simply ignore it or set it to null. In this example, the raw SQL of th joins would be something like this:
+Let's suppose your product has a subCategory field, it's subCategory field has a category field and you want to use a inner join between product and subCategory but want to use an left join on the join between subCategory and category. To do this with regen's condition you need to use the condition's fieldJoins property. It is an array of objects, and each object has the following properties: sourceField, field and type. Type is the type of the join (LEFT, INNER or RIGHT), sourceField is the source of the join statement and field is the target. If the source of the join is the entity you are searching simply ignore it or set it to null. In this example, the raw SQL of the joins would be something like this:
 ```sql
     select * from products p
     inner join sub_categories sc on p.sub_category_id = sc.id
