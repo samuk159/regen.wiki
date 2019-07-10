@@ -56,24 +56,6 @@ And, if you want, there is a even shorter way of doing this. The addCondition me
     );
 ```
 ## LogicalOperators
-```java
-    Condition rootCondition = new Condition(
-        new Condition("name", ConditionalOperator.LIKE, "Ice cream"),
-        new Condition(
-            "entryDate", 
-            ConditionalOperator.GREATER_THAN_OR_EQUAL_TO, 
-            new Date()
-        )
-    );
-    rootCondition.addCondition(
-        "name", ConditionalOperator.LIKE, "Ice cream"
-    );
-    rootCondition.addCondition(
-        "entryDate", 
-        ConditionalOperator.GREATER_THAN_OR_EQUAL_TO, 
-        new Date()
-    );
-```
 Now let's suppose you want to search the products with the name "Ice cream" and the ones with no name. Since we're talking about two conditions with the same field, the previous example won't return any record. Because it will create a query with the AND operator. In this case we need to use the OR operator. The Condition class has a logicalOperator property that indicates which logical operator to use when grouping it's sub conditions (the default value is AND). This is how you should use the OR operator:
 ```json
     {
