@@ -4,4 +4,5 @@ Welcome to the regen wiki!
 3. Joins: https://github.com/samuk159/regen/wiki/Joins
 4. Group by: https://github.com/samuk159/regen/wiki/Group-by
 5. Order by: https://github.com/samuk159/regen/wiki/Order-by
+6. Projections: https://github.com/samuk159/regen/wiki/Projections
 
