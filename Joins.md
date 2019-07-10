@@ -42,10 +42,10 @@ the equivalent condition model as JSON would be something like this:
 Or programmatically:
 ```java
     Condition condition = new Condition(new Condition("subCategory.category.name"));
-    condition.addFieldJoin("subCategory", JoinType.INNER);
+    condition.addFieldJoin(null, "subCategory", JoinType.INNER); // Or just condition.addFieldJoin("subCategory");
     condition.addFieldJoin("subCategory", "category", JoinType.LEFT);
 ```
-Since the default value of "sourceField" is null and the default value of "type" is INNER you could omit both properties in the first fieldJoin object.
+Since the default value of "sourceField" is null and the default value of "type" is INNER you can omit both properties in the first fieldJoin object.
 
 Previous:
 https://github.com/samuk159/regen/wiki/Combining-conditions
