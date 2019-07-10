@@ -44,7 +44,26 @@ There is a shorter way of doing this. Using condition's method addCondition that
         new Date()
     );
 ```
+And, if you want, there is a even shorter way of doing this. The addCondition method can receive any number of conditions instances and every Condition constructor can receive ay number of condition instances as the last argument. So you can also do it like this:
 ## LogicalOperators
+```java
+    Condition rootCondition = new Condition(
+        new Condition("name", ConditionalOperator.LIKE, "Ice cream"),
+        new Condition(
+            "entryDate", 
+            ConditionalOperator.GREATER_THAN_OR_EQUAL_TO, 
+            new Date()
+        )
+    );
+    rootCondition.addCondition(
+        "name", ConditionalOperator.LIKE, "Ice cream"
+    );
+    rootCondition.addCondition(
+        "entryDate", 
+        ConditionalOperator.GREATER_THAN_OR_EQUAL_TO, 
+        new Date()
+    );
+```
 Now let's suppose you want to search the products with the name "Ice cream" and the ones with no name. Since we're talking about two conditions with the same field, the previous example won't return any record. Because it will create a query with the AND operator. In this case we need to use the OR operator. The Condition class has a logicalOperator property that indicates which logical operator to use when grouping it's sub conditions (the default value is AND). This is how you should use the OR operator:
 ```json
     {
@@ -74,6 +93,14 @@ Or programmatically:
 You can also pass the logicalOperator in the constructor of the Condition. Like this:
 ```java
     Condition rootCondition = new Condition(LogicalOperator.OR);
+```
+Or the short version:
+```java
+    Condition rootCondition = new Condition(
+        LogicalOperator.OR, 
+        new Condition("name", ConditionalOperator.LIKE, "Ice cream"), 
+        new Condition("name", ConditionalOperator.IS_NULL)
+    );
 ```
 This tells regen to group the root condition's sub conditions by the OR operator.
 ## Combining logical operators
@@ -154,6 +181,17 @@ Or programmatically:
 
     rootCondition.addCondition(secondSubCondition);
 ```
+Or the short version:
+```java
+    Condition rootCondition = new Condition(
+        new Condition("entryDate", ConditionalOperator.GREATER_THAN_OR_EQUAL_TO, "2019-01-01T00:00:00.000Z"), 
+        new Condition(
+            LogicalOperator.OR,
+            new Condition("name", ConditionalOperator.LIKE, "Ice cream"),
+            new Condition("name", ConditionalOperator.IS_NULL)
+        )
+    );
+```
 You can use as many levels of sub conditions as your database supports.
 
 ## Access control
@@ -163,6 +201,13 @@ You liked the option to receive the Condition as JSON from client-side but are a
     // You could also just call the constructor with no arguments since AND is the default logical operator
     parentCondition.addCondition("warehouseId", usersWarehouseId);
     parentCondition.addCondition(conditionInstanceReceivedFromClientSide);
+```
+Or the short version:
+```java
+    Condition parentCondition = new Condition(
+        new Condition("warehouseId", usersWarehouseId), 
+        conditionInstanceReceivedFromClientSide
+    );
 ```
 
 Previous:
