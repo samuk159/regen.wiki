@@ -64,7 +64,7 @@ The conditionalOperator field is an enum with the following options available:
 
 If you are familiar with SQL the first 6 are self explainable and can receive any type of value. The other ones are described next:
 ### LIKE, LIKE_START, LIKE_END and CUSTOM_LIKE
-The LIKE, LIKE_START, LIKE_END and CUSTOM_LIKE operators need to receive strings. If you use the LIKE operator, as the previous example, you do not have to pass the % at the start and the end of the string. If you want to search with like operator at the start of the field use LIKE_START. If you want to search with the like operator at the end of the field use LIKE_START. If you want to use some like operator, such as the "_" operator, use CUSTOM_LIKE. It will use exactly what you passed as value and will not concatenate any operator.
+The LIKE, LIKE_START, LIKE_END and CUSTOM_LIKE operators need to receive strings. If you use the LIKE operator, as the previous example, you do not have to pass the % at the start and the end of the string. If you want to search with like operator at the start of the field use LIKE_START. If you want to search with the like operator at the end of the field use LIKE_END. If you want to use some like operator, such as the "_" operator, use CUSTOM_LIKE. It will use exactly what you passed as value and will not concatenate any operator.
 #### Example:
 ```json
     {
