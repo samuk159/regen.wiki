@@ -1,4 +1,4 @@
-# Group by
+# Order by
 The condition class also has a orderBies property, it is an array of another class called OrderBy (OBS: we decided to use the name "orderBies" in order to avoid misunderstandings between the field and the OrderBy class). The OrderBy class has a direction property (that can be "AND" or "OR" and it's default value is "AND") and a condition property. You can use the condition's field property to order by a field:
 ```json
     {
