@@ -1,5 +1,5 @@
 # Joins
-Join are pretty simple with regen's condition. You just have to separate te field by dot (".") and regen will take care of joining the relationships. Let's suppose your product has a relationship with category (OBS: We know that in a real world database there would probably be another table in the middle of the relationship, but we are ignoring this to simplify things). And you want to search by the name of the warehouse. To do this with regen simple set the field property as:
+Join are pretty simple with regen's condition. You just have to separate te field by dot (".") and regen will take care of joining the relationships. Let's suppose your product has a relationship with category (OBS: We know that in a real world database there would probably be another table in the middle of the relationship, but we are ignoring this to simplify things). And you want to search by the name of the category. To do this with regen simple set the field property as:
 ```json
     {
         "field": "category.name"
