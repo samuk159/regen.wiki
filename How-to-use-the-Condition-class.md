@@ -81,6 +81,14 @@ Or
         "value": "cream"
     }
 ```
+Or
+```json
+    {
+        "field": "name",
+        "conditionalOperator": "CUSTOM_LIKE",
+        "value": "_ce"
+    }
+```
 ### IS_NULL and IS_NOT_NULL
 The IS_NULL and IS_NOT_NULL operators with be used even if you don't specify a value for the condition. If you specify a value using these two operators, the value will just be ignored.
 #### Example:
