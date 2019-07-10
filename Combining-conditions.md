@@ -45,6 +45,16 @@ There is a shorter way of doing this. Using condition's method addCondition that
     );
 ```
 And, if you want, there is a even shorter way of doing this. The addCondition method can receive any number of conditions instances and every Condition constructor can receive ay number of condition instances as the last argument. So you can also do it like this:
+```java
+    Condition rootCondition = new Condition(
+        new Condition("name", ConditionalOperator.LIKE, "Ice cream"), 
+        new Condition(
+            "entryDate", 
+            ConditionalOperator.GREATER_THAN_OR_EQUAL_TO, 
+            new Date()
+        ), 
+    );
+```
 ## LogicalOperators
 ```java
     Condition rootCondition = new Condition(
