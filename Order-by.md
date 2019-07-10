@@ -19,7 +19,7 @@ We decided to use an object in the OrderBy class instead of just a string as the
             {
                 "direction": "ASC",
                 "condition": {
-                    "cases": [
+                    "cases": [{
                         "whenThens": [
                             {
                                 "when": {
@@ -47,7 +47,7 @@ We decided to use an object in the OrderBy class instead of just a string as the
                             }
                         ],
                         "rawOtherwise": 4
-                    ]
+                    }]
                 }
             }
         ]
