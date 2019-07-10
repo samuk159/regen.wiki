@@ -204,5 +204,6 @@ Or the short version:
 
 Previous:
 https://github.com/samuk159/regen/wiki/How-to-use-the-Condition-class
+
 Next:
 https://github.com/samuk159/regen/wiki/Joins
