@@ -23,7 +23,7 @@ You can even join entities like in the "field" property of the condition class:
         }
     }
 ```
-However, you cannot use these model in your default repository. You have to use regen's GenericProjectionRepository. The first step if autowiring it:
+However, you cannot use these model in your default repository. You have to use regen's GenericProjectionRepository. The first step is autowiring it:
 ```java
     @Autowired
     private GenericProjectionRepository<YourModel> genericProjectionRepository;
