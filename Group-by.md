@@ -15,3 +15,6 @@ Let's suppose you have a category called "Food" and it has two products. If you 
 
 Previous:
 https://github.com/samuk159/regen/wiki/Joins
+
+Next:
+https://github.com/samuk159/regen/wiki/Order-by
