@@ -49,3 +49,6 @@ Since the default value of "sourceField" is null and the default value of "type"
 
 Previous:
 https://github.com/samuk159/regen/wiki/Combining-conditions
+
+Next:
+https://github.com/samuk159/regen/wiki/Group-by
