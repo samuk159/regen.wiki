@@ -28,7 +28,7 @@ However, you cannot use these model in your default repository. You have to use 
     @Autowired
     private GenericProjectionRepository<YourModel> genericProjectionRepository;
 ```
-If you just do this spring will throw an error because it won't find an implementation of GenericProjectionRepository. To solve this you have to specify the package where spring should search for external implementations. You can do it by simply adding a ComponentScan annotation on any of your configuration classes as regen's br.inf.teorema.regen.repository.impl package:
+If you just do this spring will throw an error because it won't find an implementation of GenericProjectionRepository. To solve this you have to specify the package where spring should search for external implementations. You can do it by simply adding a ComponentScan annotation on any of your configuration classes specifying regen's br.inf.teorema.regen.repository.impl package:
 ```java
     @ComponentScan("br.inf.teorema.regen.repository.impl")
 ```
