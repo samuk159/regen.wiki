@@ -6,7 +6,7 @@ Join are pretty simple with regen's condition. You just have to separate te fiel
     }
 ```
 You can have as many joins in the same fields as you need.
-## Joins Types
+## Join Types
 By default, regen joins the entities using inner join. If you need to use a different type of join simply pass the join type in the joinType property of the condition. The available values are LEFT, INNER (default) and RIGHT. Let's suppose you want to do the previous search but want to use the left join. You can do it like this:
 ```json
     {
