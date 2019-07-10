@@ -5,7 +5,7 @@ Regen also supports projections, which is choosing fields you want your query to
         "select": [
             "id", "name"
         ],
-        "where:" {
+        "where": {
             "field": "name",
             "value": "Ice cream"
         }
@@ -17,7 +17,7 @@ You can even join entities like in the "field" property of the condition class:
         "select": [
             "id", "name", "category.name"
         ],
-        "where:" {
+        "where": {
             "field": "name",
             "value": "Ice cream"
         }
