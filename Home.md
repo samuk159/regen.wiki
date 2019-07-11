@@ -5,4 +5,5 @@ Welcome to the regen wiki!
 4. Group by: https://github.com/samuk159/regen/wiki/Group-by
 5. Order by: https://github.com/samuk159/regen/wiki/Order-by
 6. Projections: https://github.com/samuk159/regen/wiki/Projections
+7. Advanced features: https://github.com/samuk159/regen/wiki/Advanced-features
 
