@@ -48,3 +48,6 @@ After that simply call any of ConditionMediator's class selectAndWhere methods, 
 
 Previous:
 https://github.com/samuk159/regen/wiki/Order-by
+
+Next:
+https://github.com/samuk159/regen/wiki/Advanced-features
